@@ -140,10 +140,13 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 
 <p align="center">
   <a href="https://github.com/anielloheronville">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=anielloheronville&show_icons=true&count_private=true&hide_border=true&hide=prs&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" alt="Aniello Heronville's GitHub stats" />
+    <img src="https://streak-stats.demolab.com/?user=anielloheronville&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" alt="Aniello Heronville's GitHub contributions and streak" />
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/anielloheronville">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anielloheronville&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Aniello Heronville's most used languages" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=anielloheronville&bg_color=0D1117&color=C9D1D9&line=3FB950&point=3FB950&area=true&area_color=3FB950&hide_border=true&custom_title=Contribution%20activity%20%C2%B7%20Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Aniello Heronville's contribution activity graph" />
   </a>
 </p>
 
