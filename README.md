@@ -144,12 +144,6 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/anielloheronville">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=anielloheronville&bg_color=0D1117&color=C9D1D9&line=3FB950&point=3FB950&area=true&area_color=3FB950&hide_border=true&custom_title=Contribution%20activity%20%C2%B7%20Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Aniello Heronville's contribution activity graph" />
-  </a>
-</p>
-
 ## 🌐 Find me · Onde me encontrar
 
 <p align="left">
