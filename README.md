@@ -1,11 +1,13 @@
 <h1 align="center">Aniello Heronville</h1>
 
 <p align="center">
-  <strong>Full-Stack Agentic AI Engineer · Cientista de Dados</strong>
+  <strong>Full-Stack Agentic AI Engineer · Data Scientist</strong>
 </p>
 
 <p align="center">
-  Construo sistemas de gestão e agentes de IA para o agronegócio, do banco de dados à tela, e escrevo sobre o que os dados mostram.
+  I build management systems and AI agents for agribusiness, from the database to the screen, and I write about what the data shows.
+  <br />
+  <sub>Construo sistemas de gestão e agentes de IA para o agronegócio, do banco de dados à tela, e escrevo sobre o que os dados mostram.</sub>
 </p>
 
 <p align="center">
@@ -13,13 +15,51 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">
-    <img src="https://img.shields.io/badge/Meus%20artigos-3FB950?style=for-the-badge&logo=readdotcv&logoColor=0D1117" alt="Artigos" />
+    <img src="https://img.shields.io/badge/Articles%20%C2%B7%20Artigos-3FB950?style=for-the-badge&logo=readdotcv&logoColor=0D1117" alt="Articles" />
   </a>
+</p>
+
+<p align="center">
+  🇺🇸 <a href="#english">English</a> · 🇧🇷 <a href="#portugues">Português</a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+<a id="english"></a>
+
+## 👨‍💻 About me
+
+I'm Aniello Heronville, an AI engineer and data scientist based in Lucas do Rio Verde, Mato Grosso, Brazil. I have over 20 years of experience across agribusiness, industry and data, including roles at **Syngenta, Monsanto, Chevron and Fiat Powertrain**, and I've been coding since 2019.
+
+Today I'm a **Full-Stack Agentic AI Engineer at Plantar MT**, where I build the group's management systems and the AI agents that work on top of their data. My focus is **Python, React and PostgreSQL**, data pipelines with **PySpark and Databricks**, and **AI agents connected through MCP**.
+
+I hold a postgraduate degree in **Data Science and Big Data** from PUC Minas and I'm currently studying **AI for Industrial Processes**, also at PUC Minas.
+
+## 🌱 What I'm building
+
+**Plantar Hub:** a management ecosystem for an agribusiness group with 11 stores in Mato Grosso. It covers GNS Fazendas (harvest and shipping, with an offline mobile app), Plantar SOP (Master Plan and purchasing), Plantar Financeiro, Plantar RH, Plantar CRM, REBATES and Seed Manager + BARTER. Python backend, React frontend, all dockerized and in production.
+
+**XARVIS:** a voice-first AI super-agent. It has a hybrid brain (Claude in the cloud or a local model on my GPU), more than 50 tools connected through MCP that cross-reference data from every system, and a Guardian that watches the KPIs and warns before things become problems.
+
+<sub>These systems live in private repositories. My public projects are pinned below.</sub>
+
+## 📝 Articles
+
+I write on LinkedIn about data and AI applied to agribusiness and the economy, with the code open here on GitHub. The articles are in Portuguese.
+
+- **[How much of the soybean price rise reaches your plate?](https://www.linkedin.com/pulse/quanto-da-alta-soja-chega-ao-seu-prato-aniello-heronville-h0gbf/)** Soybeans in BRL per bag against Brazil's food inflation (IPCA), in a PySpark pipeline on Databricks with MLflow. [Code](https://github.com/anielloheronville/precos_alimentos_ipca)
+- **[How much of the oil barrel reaches the pump?](https://www.linkedin.com/pulse/quanto-do-barril-chega-%C3%A0-bomba-aniello-heronville-nistf/)** A fuel price radar built on open data from ANP, Brazil's oil and gas regulator. [Code](https://github.com/anielloheronville/anp-precos-databricks)
+- **[Smart Farm Management Dashboard](https://www.linkedin.com/pulse/dashboard-de-gest%C3%A3o-agr%C3%ADcola-inteligente-aniello-heronville-ninkf/)**
+- **[EngManager Pro: full-stack construction management](https://www.linkedin.com/pulse/chega-de-planilhas-desconectadas-apresento-o-pro-novo-heronville-0y8yf/)**
+
+---
+
+<a id="portugues"></a>
+
+<details>
+<summary><h2>🇧🇷 Português</h2></summary>
+
+### 👨‍💻 Sobre mim
 
 Sou o Aniello Heronville, engenheiro de IA e cientista de dados de Lucas do Rio Verde, Mato Grosso. Tenho mais de 20 anos de carreira entre agronegócio, indústria e dados, com passagens por **Syngenta, Monsanto, Chevron e Fiat Powertrain**, e programo desde 2019.
 
@@ -27,7 +67,7 @@ Hoje sou **Full-Stack Agentic AI Engineer na Plantar MT**, onde construo o ecoss
 
 Sou pós-graduado em **Ciência de Dados e Big Data** pela PUC Minas e faço pós-graduação em **IA para Processos Industriais**, também na PUC Minas.
 
-## 🌱 O que estou construindo
+### 🌱 O que estou construindo
 
 **Plantar Hub:** ecossistema de gestão de um grupo do agronegócio com 11 lojas em Mato Grosso. Reúne GNS Fazendas (colheita e expedição, com app mobile offline), Plantar SOP (Grade Mestra e compras), Plantar Financeiro, Plantar RH, Plantar CRM, REBATES e Seed Manager + BARTER. Backend em Python, frontend em React, tudo em Docker e em produção.
 
@@ -35,7 +75,7 @@ Sou pós-graduado em **Ciência de Dados e Big Data** pela PUC Minas e faço pó
 
 <sub>Os repositórios desses sistemas são privados. Os projetos públicos estão fixados logo abaixo.</sub>
 
-## 📝 Artigos
+### 📝 Artigos
 
 Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o código aberto aqui no GitHub.
 
@@ -44,15 +84,19 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 - **[Dashboard de Gestão Agrícola Inteligente](https://www.linkedin.com/pulse/dashboard-de-gest%C3%A3o-agr%C3%ADcola-inteligente-aniello-heronville-ninkf/)**
 - **[EngManager Pro: gestão de obras full-stack](https://www.linkedin.com/pulse/chega-de-planilhas-desconectadas-apresento-o-pro-novo-heronville-0y8yf/)**
 
+</details>
+
+---
+
 <p align="center">
   <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ler%20todos%20os%20artigos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Leia os artigos de Aniello Heronville no LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Read%20all%20articles%20%C2%B7%20Ler%20todos%20os%20artigos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Read Aniello Heronville's articles on LinkedIn" />
   </a>
 </p>
 
-## 🛠️ Tecnologias
+## 🛠️ Tech stack · Tecnologias
 
-**Dados e IA**
+**Data & AI · Dados e IA**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -65,7 +109,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
-**Backend, banco de dados e integrações**
+**Backend, databases & integrations · Backend, banco de dados e integrações**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
@@ -73,7 +117,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Frontend, mobile e BI**
+**Frontend, mobile & BI**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
@@ -82,7 +126,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-**Infraestrutura e fluxo de desenvolvimento**
+**Infrastructure & workflow · Infraestrutura e fluxo de desenvolvimento**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
@@ -90,29 +134,31 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
-![IA agêntica aplicada ao negócio](https://img.shields.io/badge/IA%20ag%C3%AAntica%20aplicada%20ao%20neg%C3%B3cio-3FB950?style=flat&logo=probot&logoColor=0D1117)
+![Agentic AI for business](https://img.shields.io/badge/Agentic%20AI%20for%20business-3FB950?style=flat&logo=probot&logoColor=0D1117)
 
 ## 📊 GitHub
 
 <p align="center">
   <a href="https://github.com/anielloheronville">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=anielloheronville&show_icons=true&count_private=true&hide_border=true&hide=prs&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" alt="Estatísticas do GitHub de Aniello Heronville" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=anielloheronville&show_icons=true&count_private=true&hide_border=true&hide=prs&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" alt="Aniello Heronville's GitHub stats" />
   </a>
   <a href="https://github.com/anielloheronville">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anielloheronville&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Linguagens mais usadas por Aniello Heronville" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anielloheronville&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Aniello Heronville's most used languages" />
   </a>
 </p>
 
-## 🌐 Onde me encontrar
+## 🌐 Find me · Onde me encontrar
 
 <p align="left">
   <a href="https://www.linkedin.com/in/anielloheronville/">LinkedIn</a> ·
-  <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">Artigos</a> ·
+  <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">Articles · Artigos</a> ·
   <a href="https://github.com/anielloheronville">GitHub</a>
 </p>
 
 ---
 
 <p align="center">
+  <i>Data in the field, AI in the decision, one system at a time.</i>
+  <br />
   <i>Dados no campo, IA na decisão, um sistema de cada vez.</i>
 </p>
