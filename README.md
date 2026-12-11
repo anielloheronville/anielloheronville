@@ -1,13 +1,15 @@
 <h1 align="center">Aniello Heronville</h1>
 
 <p align="center">
+  <strong>English</strong> | <a href="https://github.com/anielloheronville/anielloheronville/blob/main/README.pt-BR.md">Português</a>
+</p>
+
+<p align="center">
   <strong>Full-Stack Agentic AI Engineer · Data Scientist</strong>
 </p>
 
 <p align="center">
-  I build management systems and AI agents for agribusiness, from the database to the screen, and I write about what the data shows.
-  <br />
-  <sub>Construo sistemas de gestão e agentes de IA para o agronegócio, do banco de dados à tela, e escrevo sobre o que os dados mostram.</sub>
+  I build management systems and AI agents for agribusiness, from the database to the user interface, and I write about what the data shows.
 </p>
 
 <p align="center">
@@ -15,88 +17,72 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">
-    <img src="https://img.shields.io/badge/Articles%20%C2%B7%20Artigos-3FB950?style=for-the-badge&logo=readdotcv&logoColor=0D1117" alt="Articles" />
+    <img src="https://img.shields.io/badge/Articles-3FB950?style=for-the-badge&logo=readdotcv&logoColor=0D1117" alt="Articles" />
   </a>
-</p>
-
-<p align="center">
-  🇺🇸 <a href="#english">English</a> · 🇧🇷 <a href="#portugues">Português</a>
 </p>
 
 ---
 
-<a id="english"></a>
+## About me
 
-## 👨‍💻 About me
+I'm an AI engineer and data scientist based in Lucas do Rio Verde, Mato Grosso, Brazil. I have more than 20 years of experience across agribusiness, industry and data, including roles at **Syngenta, Monsanto, Chevron and Fiat Powertrain**, and I've been writing code since 2019.
 
-I'm Aniello Heronville, an AI engineer and data scientist based in Lucas do Rio Verde, Mato Grosso, Brazil. I have over 20 years of experience across agribusiness, industry and data, including roles at **Syngenta, Monsanto, Chevron and Fiat Powertrain**, and I've been coding since 2019.
+I'm currently a **Full-Stack Agentic AI Engineer at Plantar MT**, where I build the group's management systems and the AI agents that work on top of their data. My focus:
 
-Today I'm a **Full-Stack Agentic AI Engineer at Plantar MT**, where I build the group's management systems and the AI agents that work on top of their data. My focus is **Python, React and PostgreSQL**, data pipelines with **PySpark and Databricks**, and **AI agents connected through MCP**.
+- **Applications:** Python, React and PostgreSQL
+- **Data pipelines:** PySpark and Databricks
+- **AI agents:** tools connected through the Model Context Protocol (MCP)
 
-I hold a postgraduate degree in **Data Science and Big Data** from PUC Minas and I'm currently studying **AI for Industrial Processes**, also at PUC Minas.
+**Education:** postgraduate specialization in Data Science and Big Data (PUC Minas); currently enrolled in a postgraduate program in AI for Industrial Processes (PUC Minas).
 
-## 🌱 What I'm building
+## What I'm building
 
-**Plantar Hub:** a management ecosystem for an agribusiness group with 11 stores in Mato Grosso. It covers GNS Fazendas (harvest and shipping, with an offline mobile app), Plantar SOP (Master Plan and purchasing), Plantar Financeiro, Plantar RH, Plantar CRM, REBATES and Seed Manager + BARTER. Python backend, React frontend, all dockerized and in production.
+- **Plantar Hub:** a management ecosystem for an agribusiness group with 11 stores in Mato Grosso. It covers GNS Fazendas (harvest and shipping, with an offline mobile app), Plantar SOP (Master Plan and purchasing), Plantar Financeiro (finance), Plantar RH (HR), Plantar CRM, REBATES and Seed Manager + BARTER. Python backend, React frontend, fully containerized with Docker and running in production.
+- **XARVIS:** a voice-first AI super-agent. It has a hybrid brain (Claude in the cloud or a local model on my GPU), more than 50 tools connected through MCP that cross-reference data from every system, and a Guardian that monitors KPIs and raises alerts before issues become problems.
 
-**XARVIS:** a voice-first AI super-agent. It has a hybrid brain (Claude in the cloud or a local model on my GPU), more than 50 tools connected through MCP that cross-reference data from every system, and a Guardian that watches the KPIs and warns before things become problems.
+<sub>These systems live in private repositories. My public projects are listed below.</sub>
 
-<sub>These systems live in private repositories. My public projects are pinned below.</sub>
+## Selected public projects
 
-## 📝 Articles
+**Data engineering and econometrics (2026)**
+
+| Project | What it is |
+|---|---|
+| [precos_alimentos_ipca](https://github.com/anielloheronville/precos_alimentos_ipca) | International soybean prices (BRL per bag) vs. Brazil's food inflation (IPCA) after COVID: a PySpark/Databricks medallion pipeline with OLS pass-through regressions (HAC standard errors) and Granger tests, tracked in MLflow. |
+| [anp-precos-databricks](https://github.com/anielloheronville/anp-precos-databricks) | Fuel price radar on open data from ANP, Brazil's oil and gas regulator, in PySpark + Databricks: Unity Catalog medallion, price premium by fuel brand, a next-week price-rise model, and oil-to-pump pass-through scenarios. |
+
+**Earlier projects (2025)**
+
+| Project | What it is |
+|---|---|
+| [simulador-agricola](https://github.com/anielloheronville/simulador-agricola) | Tool to find the most profitable and safest planting window for soybean and corn crops (Dash). |
+| [Gestor_Agronomico](https://github.com/anielloheronville/Gestor_Agronomico) | Strategic operations management for farms. |
+| [Site_View](https://github.com/anielloheronville/Site_View) | Crop management app: productivity and costs (Streamlit). |
+| [PMO_Control_Tower_Final](https://github.com/anielloheronville/PMO_Control_Tower_Final) | Project management in a professional app. |
+| [CMOC](https://github.com/anielloheronville/CMOC) | Strategic operations management dashboard (Dash, Prophet, XGBoost). |
+| [App_Dashboard_Performance](https://github.com/anielloheronville/App_Dashboard_Performance) | Broker performance management (Streamlit). |
+| [Supply_Chain_Final](https://github.com/anielloheronville/Supply_Chain_Final) | Interactive Streamlit dashboard that simulates supply-chain operations. |
+| [Fraud_Detection](https://github.com/anielloheronville/Fraud_Detection) | Predictive model for card-transaction fraud detection (Streamlit, XGBoost, SHAP). |
+| [Attrition-HR](https://github.com/anielloheronville/Attrition-HR) | Predictive model for employee attrition (Streamlit, scikit-learn). |
+
+## Articles
 
 I write on LinkedIn about data and AI applied to agribusiness and the economy, with the code open here on GitHub. The articles are in Portuguese.
 
 - **[How much of the soybean price rise reaches your plate?](https://www.linkedin.com/pulse/quanto-da-alta-soja-chega-ao-seu-prato-aniello-heronville-h0gbf/)** Soybeans in BRL per bag against Brazil's food inflation (IPCA), in a PySpark pipeline on Databricks with MLflow. [Code](https://github.com/anielloheronville/precos_alimentos_ipca)
-- **[How much of the oil barrel reaches the pump?](https://www.linkedin.com/pulse/quanto-do-barril-chega-%C3%A0-bomba-aniello-heronville-nistf/)** A fuel price radar built on open data from ANP, Brazil's oil and gas regulator. [Code](https://github.com/anielloheronville/anp-precos-databricks)
+- **[How much of the oil barrel reaches the pump?](https://www.linkedin.com/pulse/quanto-do-barril-chega-%C3%A0-bomba-aniello-heronville-nistf/)** A fuel price radar built on open data from ANP. [Code](https://github.com/anielloheronville/anp-precos-databricks)
 - **[Smart Farm Management Dashboard](https://www.linkedin.com/pulse/dashboard-de-gest%C3%A3o-agr%C3%ADcola-inteligente-aniello-heronville-ninkf/)**
 - **[EngManager Pro: full-stack construction management](https://www.linkedin.com/pulse/chega-de-planilhas-desconectadas-apresento-o-pro-novo-heronville-0y8yf/)**
 
----
-
-<a id="portugues"></a>
-
-<details>
-<summary><h2>🇧🇷 Português</h2></summary>
-
-### 👨‍💻 Sobre mim
-
-Sou o Aniello Heronville, engenheiro de IA e cientista de dados de Lucas do Rio Verde, Mato Grosso. Tenho mais de 20 anos de carreira entre agronegócio, indústria e dados, com passagens por **Syngenta, Monsanto, Chevron e Fiat Powertrain**, e programo desde 2019.
-
-Hoje sou **Full-Stack Agentic AI Engineer na Plantar MT**, onde construo o ecossistema de sistemas de gestão do grupo e os agentes de IA que trabalham em cima desses dados. Meu foco está em **Python, React e PostgreSQL**, em pipelines de dados com **PySpark e Databricks** e em **agentes de IA conectados via MCP**.
-
-Sou pós-graduado em **Ciência de Dados e Big Data** pela PUC Minas e faço pós-graduação em **IA para Processos Industriais**, também na PUC Minas.
-
-### 🌱 O que estou construindo
-
-**Plantar Hub:** ecossistema de gestão de um grupo do agronegócio com 11 lojas em Mato Grosso. Reúne GNS Fazendas (colheita e expedição, com app mobile offline), Plantar SOP (Grade Mestra e compras), Plantar Financeiro, Plantar RH, Plantar CRM, REBATES e Seed Manager + BARTER. Backend em Python, frontend em React, tudo em Docker e em produção.
-
-**XARVIS:** super-agente de IA voice-first. Tem cérebro híbrido (Claude na nuvem ou modelo local na GPU), mais de 50 ferramentas via MCP cruzando os dados dos sistemas e um Guardian que monitora os KPIs e avisa antes que virem problema.
-
-<sub>Os repositórios desses sistemas são privados. Os projetos públicos estão fixados logo abaixo.</sub>
-
-### 📝 Artigos
-
-Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o código aberto aqui no GitHub.
-
-- **[Quanto da alta da soja chega ao seu prato?](https://www.linkedin.com/pulse/quanto-da-alta-soja-chega-ao-seu-prato-aniello-heronville-h0gbf/)** Soja em R$/saca contra o IPCA Alimentação, num pipeline PySpark no Databricks com MLflow. [Ver código](https://github.com/anielloheronville/precos_alimentos_ipca)
-- **[Quanto do barril chega à bomba?](https://www.linkedin.com/pulse/quanto-do-barril-chega-%C3%A0-bomba-aniello-heronville-nistf/)** Radar de preços de combustíveis com os dados abertos da ANP. [Ver código](https://github.com/anielloheronville/anp-precos-databricks)
-- **[Dashboard de Gestão Agrícola Inteligente](https://www.linkedin.com/pulse/dashboard-de-gest%C3%A3o-agr%C3%ADcola-inteligente-aniello-heronville-ninkf/)**
-- **[EngManager Pro: gestão de obras full-stack](https://www.linkedin.com/pulse/chega-de-planilhas-desconectadas-apresento-o-pro-novo-heronville-0y8yf/)**
-
-</details>
-
----
-
 <p align="center">
   <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">
-    <img src="https://img.shields.io/badge/LinkedIn-Read%20all%20articles%20%C2%B7%20Ler%20todos%20os%20artigos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Read Aniello Heronville's articles on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Read%20all%20articles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Read Aniello Heronville's articles on LinkedIn" />
   </a>
 </p>
 
-## 🛠️ Tech stack · Tecnologias
+## Tech stack
 
-**Data & AI · Dados e IA**
+**Data & AI**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -109,7 +95,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
-**Backend, databases & integrations · Backend, banco de dados e integrações**
+**Backend, databases & integrations**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
@@ -126,7 +112,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-**Infrastructure & workflow · Infraestrutura e fluxo de desenvolvimento**
+**Infrastructure & workflow**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
@@ -136,7 +122,7 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 ![Agentic AI for business](https://img.shields.io/badge/Agentic%20AI%20for%20business-3FB950?style=flat&logo=probot&logoColor=0D1117)
 
-## 📊 GitHub
+## GitHub activity
 
 <p align="center">
   <a href="https://github.com/anielloheronville">
@@ -144,11 +130,11 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
   </a>
 </p>
 
-## 🌐 Find me · Onde me encontrar
+## Find me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/anielloheronville/">LinkedIn</a> ·
-  <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">Articles · Artigos</a> ·
+  <a href="https://www.linkedin.com/in/anielloheronville/recent-activity/articles/">Articles</a> ·
   <a href="https://github.com/anielloheronville">GitHub</a>
 </p>
 
@@ -156,6 +142,4 @@ Escrevo no LinkedIn sobre dados e IA aplicados ao agro e à economia, com o cód
 
 <p align="center">
   <i>Data in the field, AI in the decision, one system at a time.</i>
-  <br />
-  <i>Dados no campo, IA na decisão, um sistema de cada vez.</i>
 </p>
